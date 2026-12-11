@@ -1,70 +1,62 @@
-# \# Networking and Security Labs
 
-# 
+# Networking & Security Labs
 
-# This repository documents my hands-on networking and cybersecurity labs completed while preparing for the Cisco CCNA and developing practical infrastructure support skills.
+A collection of hands-on networking and cybersecurity labs designed to strengthen my understanding of network infrastructure, security controls, and technical troubleshooting while preparing for the Cisco Certified Network Associate (CCNA) certification.
 
-# 
+## Objectives
 
-# \## Objectives
+- Strengthen routing and switching fundamentals.
+- Develop practical network configuration and troubleshooting skills.
+- Analyze network traffic and protocols using Wireshark.
+- Implement network segmentation and access control concepts.
+- Develop professional technical documentation.
 
-# 
+## Tools & Technologies
 
-# \- Strengthen routing and switching fundamentals
+| Tool | Purpose |
+| :--- | :--- |
+| Cisco Packet Tracer | Network simulation and configuration |
+| Wireshark | Packet capture and protocol analysis |
+| Cisco IOS CLI | Network device configuration and management |
+| Windows | Network troubleshooting and system utilities |
 
-# \- Practice network configuration and troubleshooting
+## Lab Portfolio
 
-# \- Analyze common protocols using Wireshark
+### Cisco Packet Tracer
 
-# \- Apply network segmentation and access control concepts
+| Lab | Topics Covered | Status |
+| :--- | :--- | :--- |
+| Small Office Network | IP addressing, switching, router configuration | ⚪ Planned |
+| VLAN Segmentation | VLANs, trunking, inter-VLAN routing | ⚪ Planned |
+| DHCP & NAT | Dynamic IP assignment, address translation | ⚪ Planned |
+| Access Control Lists | Standard and extended ACLs | ⚪ Planned |
 
-# \- Document technical work clearly and professionally
+### Wireshark
 
-# 
+| Lab | Topics Covered | Status |
+| :--- | :--- | :--- |
+| TCP Handshake Analysis | SYN, SYN-ACK, ACK | ⚪ Planned |
+| DNS Traffic Analysis | DNS queries, responses, record types | ⚪ Planned |
+| DHCP Traffic Analysis | Discover, Offer, Request, Acknowledge | ⚪ Planned |
 
-# \## Lab Environment
+### Status Legend
 
-# 
+- ⚪ Planned
+- 🟡 In Progress
+- 🟢 Completed
 
-# \- Cisco Packet Tracer
+## Documentation Standards
 
-# \- Wireshark
+Each lab will include the following, where applicable:
 
-# \- Windows
+1. **Overview** — Purpose, objectives, and scenario.
+2. **Network Topology** — Network diagrams and device relationships.
+3. **IP Addressing** — Addressing tables and subnet information.
+4. **Configuration** — Implementation steps and commands.
+5. **Verification** — Connectivity tests and command outputs.
+6. **Troubleshooting** — Identified issues and resolutions.
+7. **Lessons Learned** — Key findings and technical takeaways.
 
-# \- Cisco IOS command-line interface 
+## Disclaimer
 
-# \# Packet Tracer Labs
-
-# | Lab | Topics | Status |
-
-# |---|---|---|
-
-# | Small Office Network | IP addressing, switches, router configuration | Planned |
-
-# | VLAN Segmentation | VLANs, trunks, inter-VLAN routing | Planned |
-
-# | DHCP and NAT | DHCP, NAT, connectivity testing | Planned |
-
-# | ACL Security | Standard and extended ACLs | Planned | 
-
-# \# Wireshark Labs
-
-# | Lab | Topics | Status |
-
-# |---|---|---|
-
-# | TCP Handshake Analysis | SYN, SYN-ACK, ACK | Planned |
-
-# | DNS Traffic Analysis | Queries, responses, record types | Planned |
-
-# | DHCP Analysis | Discover, Offer, Request, Acknowledge | Planned |
-
-# \# Documentation Standards
-
-# Each lab includes: Purpose and scenario, Network topology, Addressing information, Configuration steps, Verification commands, Troubleshooting observations, Lessons learned
-
-# \# Disclaimer
-
-# These labs were completed in simulated or personally controlled environments for educational purposes. No employer, client, or production network information is included.
-
+All labs are conducted in simulated or personally controlled environments for educational and professional development purposes. No employer, client, or production network information is included.
