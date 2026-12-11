@@ -1,12 +1,8 @@
 # CCNA Studies
 
-This section documents my hands-on labs, study notes, and
-technical exercises while preparing for the Cisco Certified
-Network Associate (CCNA) certification.
+This section documents my hands-on labs, study notes, and technical exercises while preparing for the Cisco Certified Network Associate (CCNA) certification.
 
-The goal is to develop practical networking, infrastructure,
-security, and troubleshooting skills while documenting my
-learning progression.
+The goal is to develop practical networking, infrastructure, security, and troubleshooting skills while documenting my learning progression.
 
 ## Learning Objectives
 
@@ -54,8 +50,15 @@ Each lab includes the following, where applicable:
 - 🟡 In Progress
 - 🟢 Completed
 
+## Acknowledgments & Learning Resources
+
+The CCNA study materials and guided Packet Tracer labs in this repository are primarily based on the CCNA 200-301
+course by [Jeremy's IT Lab](https://www.youtube.com/@JeremysITLab).
+
+Credit goes to Jeremy's IT Lab for the original course content, lab scenarios, and educational resources.
+
+This repository documents my personal learning progress, lab implementations, technical observations, and understanding of networking concepts.
+
 ## Disclaimer
 
-All labs are conducted in simulated or personally controlled
-environments for educational and professional development
-purposes.
+All labs are conducted in simulated or personally controlled environments for educational and professional development purposes.
