@@ -31,7 +31,7 @@ The lab involves recreating a simulated enterprise network consisting of two geo
 
 The topology consists of three main sections:
 
-![Day 01 Network Topology](./CCNA-Studies/Packet-Tracer/Day-01-Packet-Tracer-Introduction/Day 1 Lab Topology.png)
+![Day 01 Network Topology](./topology.png)
 
 - **New York Branch:** Two desktop PCs, a switch,
   a router, and a firewall.
