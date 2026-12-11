@@ -43,8 +43,7 @@ The topology consists of three main sections:
 ## Verification & Results
 
 - Successfully recreated the required network topology.
-- Connected and labeled the required network devices.
-- Observed active and inactive link status indicators.
+- Understood how to navigate Packet Tracer.
 - Verified my lab results with Jeremy's IT Lab Day 1 lab to ensure accuracy!
 
 This lab focused on topology construction rather than IP addressing, device configuration, or end-to-end connectivity testing.
